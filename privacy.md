@@ -49,6 +49,8 @@ CozyB connects only when you do one of these things. Each time, the service you 
 - **Finding a paper book:** the words you type in the book search, and requests for covers, go to Open Library (openlibrary.org), run by the Internet Archive (USA). More: help.archive.org
 - **Pen to text (off unless you switch it on):** CozyB uses Google's ML Kit to read handwriting on your device. Switching it on downloads a handwriting language pack from Google. **What you write is read on your device and never sent.** While Pen to text is on, Google's ML Kit sends Google technical information for diagnostics and usage statistics: details about your device (maker, model, system version), the app's name and version, a random identifier for this installation (not meant to identify you or your device), how quickly the reader worked, error codes and the chosen language. Google says this is encrypted on the way and not passed on to third parties. You can switch Pen to text off at any time in Settings, and then ML Kit isn't used. More: developers.google.com/ml-kit/android-data-disclosure and policies.google.com/privacy
 
+On iPhone and iPad, Pen to text can use Apple's own handwriting reader instead (the default there): it is built into the phone, downloads nothing and sends nothing to anyone; Google's ML Kit isn't used unless you choose Google's reader.
+
 Getting the app, and any purchases, go through Google Play or Apple's App Store. They have their own privacy policies, and they may collect information about installs, purchases and (if you agreed in your phone's settings) crashes. We receive only the summary numbers the stores give every developer, such as how many people installed the app, never anything about you as a person.
 
 ## The private AI
