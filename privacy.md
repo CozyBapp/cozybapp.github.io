@@ -4,7 +4,7 @@ title: CozyB Privacy Policy
 
 # CozyB Privacy Policy
 
-Last updated: 10 December 2026
+Last updated: 11 December 2026
 
 ## The short version
 
@@ -54,6 +54,8 @@ Getting the app, and any purchases, go through Google Play or Apple's App Store.
 ## The private AI
 
 The private AI runs entirely on your device. Your questions, your notes and its answers are never sent anywhere. Answers are kept only if you add them to a page. The diary never uses AI.
+
+On iPhones that have Apple Intelligence switched on, you can choose Apple's built-in model instead of downloading one. CozyB uses only the part of Apple Intelligence that runs on your iPhone, so your notes and questions stay on your device; nothing is sent to Apple or to us.
 
 ## Your diary and the support card
 
